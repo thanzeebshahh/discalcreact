@@ -1,0 +1,64 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fffefe;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200vh;
+  margin: 0;
+  background-image: url('https://cdn.pixabay.com/photo/2017/02/12/12/42/wall-2059909_1280.png');
+}
+
+h1 {
+  color: #fdfdff;
+  margin-bottom: 30px;
+}
+
+.calculator-container {
+  background: #1e1e1e;
+  padding: 30px 40px;
+  /* border-radius: 20px; */
+  /* box-shadow: 0 10px 30px rgb(0, 30, 255); */
+  text-align: center;
+  width: 450px;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  /* border-radius: 8px; */
+  border: 1px solid #001eff;
+  background-color: #121212;
+  color: #fff;
+  font-size: 12px;
+}
+
+/* input:focus {
+  outline: none;
+  border-color: #ff4d4d;
+  box-shadow: 0 0 5px #ff0000;
+} */
+
+button {
+  width: 50%;
+  padding: 10px;
+  margin: 8px 5px;
+  border: none;
+  /* border-radius: 6px; */
+  background-color: #0040ff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffffff;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #1100ff;
+}
